@@ -1,4 +1,4 @@
-@foreach ($box as $boxitem)
+<div>@foreach ($box as $boxitem)
     @if ($boxitem->cat_Name != null)
         <option value='{{ $boxitem->cat_Name }} '> {{ $boxitem->cat_Name }}
 
@@ -24,4 +24,4 @@
 
         </option>
     @endif
-@endforeach
+@endforeach  </div>
