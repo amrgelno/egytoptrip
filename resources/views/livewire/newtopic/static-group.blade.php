@@ -1,3 +1,4 @@
+<div>    
 @foreach ($SNumbers as $SNumbersitem)
     @if ($SNumbersitem->SNumber_Name != null)
         <option value='{{ $SNumbersitem->SNumber_Name }}'> {{ $SNumbersitem->SNumber_Name }}
@@ -25,4 +26,4 @@
 
         </option>
     @endif
-@endforeach
+@endforeach  </div>
