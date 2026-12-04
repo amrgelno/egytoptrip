@@ -11,11 +11,11 @@
     <meta name="google-adsense-account" content="ca-pub-7202948418825805">
 
 
-    @if (!auth::guard('admin')->check())
+
     @if(empty(@$_GET))
         <meta http-equiv='refresh' rel='preload' content='0,url={{ config('app.url') }}?MainM_ID=1' /> <!--  hotreload -->
     @endif
-@endif
+
 
 
     @if (auth::guard('admin')->check())
