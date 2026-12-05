@@ -5,6 +5,11 @@ body{
 direction: ltr!important;
 }
 
+   #hero-slide .carousel-caption  {
+    WIDTH: 100%;
+    FONT-SIZE: xx-large;}
+
+    
 .carousel-control-prev{display:none!important;}
 .carousel-control-next{display:none!important;}
 
