@@ -1,112 +1,115 @@
 <style>
 
-    
+
 body{
-direction: ltr!important;    
+direction: ltr!important;
 }
+
+.carousel-control-prev{display:none!important;}
+.carousel-control-next{display:none!important;}
+
+
+.carousel-indicators{
+
+display:none!important;
+
+}
+
 
 
 p.text-white.d-flex.mt-3 {
-    visibility: hidden;
+visibility: hidden;
 }
 
-    
-    
+
 .swiper-slide {display:grid !important;}
 .swiper-wrapper{min-width:0 !important;}
 
-     :root {
-            --bgimage: Front/IMG/
-        }
+:root {
+    --bgimage: Front/IMG/
+}
 
-        [v-cloak]>* {
+[v-cloak]>* {
 
-            display: none;
+    display: none;
 
-        }
+}
 
 #app{
 display:none;
 direction: ltr;
 }
 
-        .container-fluid {
-            padding-right: unset;
-            padding-left: unset;
-            overflow-x: hidden;
-        }
+.container-fluid {
+    padding-right: unset;
+    padding-left: unset;
+    overflow-x: hidden;
+}
 
 
-        .gt_switcher-popup:active .gt_white_content{
+.gt_switcher-popup:active .gt_white_content{
 
-            display:block;
-        }
+    display:block;
+}
 
 .featured-block {
 
-    height: auto;
-  padding-bottom: 11px;
+height: auto;
+padding-bottom: 11px;
 
 }
 
 .topic-FRAME #Accordion1{
 
 
-    border-top: 0.2px solid #000;
+border-top: 0.2px solid #000;
 
 }
 
 
 .topic-FRAME .AccordionPanelContent{
- border-left: 0.2px solid #000;
- background: #feb251;
+border-left: 0.2px solid #000;
+background: #feb251;
 }
 
 
 
 
 .topic-FRAME .AccordionPanel {
-    display: flex;
-    flex-direction: row;
+display: flex;
+flex-direction: row;
 
-    flex-direction: row;
-    /* align-content: center; */
-    justify-content: center;
-    align-items: center;
+flex-direction: row;
+/* align-content: center; */
+justify-content: center;
+align-items: center;
 }
 
 
 .topic-FRAME .AccordionPanelTab {
-    border-radius: 87px;
-    background-color: unset;
-    border-top: unset;
-    border-bottom: unset;
-    width: 624px;
+border-radius: 87px;
+background-color: unset;
+border-top: unset;
+border-bottom: unset;
+width: 624px;
 }
 
 
 
 .topic-FRAME .AccordionPanelTab:focus-within {
-    background: unset!important;
+background: unset!important;
 }
 
 
 .topic-FRAME .Accordine-bt:active{ width: 100px;
 background-color: unset;
- }
+}
 
 
 
 
 
 </style>
-
-
-
-
-
-
-
 
 
 @if (@$_GET['MainM_ID'])
