@@ -6,6 +6,8 @@ direction: ltr!important;
 }
 
    @media screen and (max-width: 480px) {
+       padding-bottom: 50px !important;
+       padding-right: 107px !important;
       font-size: x-large;
         top: 10%!important;
           left: 0%!important;
