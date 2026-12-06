@@ -11,7 +11,7 @@ direction: ltr!important;
        FONT-SIZE: larger!important;
         top: 10%!important;
           left: 0%!important;
-         WIDTH: 100%;
+            width: fit-content!important;
     }
 
     @media (min-width: 768px) {
