@@ -6,7 +6,7 @@ direction: ltr!important;
 }
 
    #hero-slide .carousel-caption  {
-    top: 16%;
+    top: 20%;
     left: 0px;
     WIDTH: 100%;
     FONT-SIZE: xx-large;}
