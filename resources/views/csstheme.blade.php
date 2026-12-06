@@ -5,17 +5,17 @@ body{
 direction: ltr!important;
 }
 
-    @media (min-width: 600px) {
+   @media screen and (max-width: 480px) {
       font-size: x-large;
-        top: 10%;
+        top: 10%!important;
           left: 0%!important;
          WIDTH: 100%;
     }
 
     @media (min-width: 768px) {
    #hero-slide .carousel-caption  {
-    top: 20%;
-    left: 0%;
+    top: 20%!important;
+    left: 0%!important;
     WIDTH: 100%;
     FONT-SIZE: xxx-large;}}
 
