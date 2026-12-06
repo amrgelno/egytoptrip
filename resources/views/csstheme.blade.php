@@ -7,15 +7,15 @@ direction: ltr!important;
 
     @media (min-width: 600px) {
       font-size: x-large;
-        top: 16%;
-          left: 0px;
+        top: 10%;
+          left: 0%;
          WIDTH: 100%;
     }
 
     @media (min-width: 768px) {
    #hero-slide .carousel-caption  {
     top: 20%;
-    left: 0px;
+    left: 0%;
     WIDTH: 100%;
     FONT-SIZE: xxx-large;}}
 
