@@ -8,7 +8,7 @@ direction: ltr!important;
     @media (min-width: 600px) {
       font-size: x-large;
         top: 10%;
-          left: 0%;
+          left: 0%!important;
          WIDTH: 100%;
     }
 
