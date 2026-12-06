@@ -8,7 +8,7 @@ direction: ltr!important;
    @media screen and (max-width: 480px) {
        padding-bottom: 50px !important;
        padding-right: 107px !important;
-       FONT-SIZE: larger;
+       FONT-SIZE: larger!important;
         top: 10%!important;
           left: 0%!important;
          WIDTH: 100%;
@@ -19,7 +19,7 @@ direction: ltr!important;
     top: 20%!important;
     left: 0%!important;
     WIDTH: 100%;
-    FONT-SIZE: xxx-large;}}
+    FONT-SIZE: xxx-large!important;}}
 
     
 .carousel-control-prev{display:none!important;}
