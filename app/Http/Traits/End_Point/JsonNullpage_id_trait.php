@@ -49,6 +49,7 @@ $fpforms=fpforms::where ('nav_id',1)->get();
 
 $box=box::where ('nav_id',1)->get();
 
+ $navcard=box::where('nav_id','1')->get();
 
 $boxMax=box::where('BOX_STYLE' , '=','BoxModel3')->where ('nav_id',1)->whereRaw("id = (select Max(id) from boxes where  BOX_STYLE='BoxModel3'  and  nav_id=1)")->get();
 
@@ -129,6 +130,7 @@ foreach ($boxIDMin as $Minitem){
           "nav_subm":'.$nav_subm.',
           "topic":'.$topic.',
           "box":'.$box.',
+          "navcard" : '.$navcard.',
           "boxMax":'.$boxMax.',
           "boxMin":'.$boxMin.',
           "cover":'.$cover.',
@@ -159,7 +161,7 @@ foreach ($boxIDMin as $Minitem){
           "boxMinID": "'.$boxMinID.'",
           "box_ID" : "'.$box_id.'",
           "Topic_ID" : "'.$Topic_id.'",
-            "lang":"'.$lang.'",
+          "lang":"'.$lang.'",
           "member":"'. $member.'",
           "member_user" : "'. $member_user.'",
           "member_id" :"'. $member_id.'",
