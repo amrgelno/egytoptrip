@@ -58,6 +58,9 @@ Trait  Jsonbox_id_trait
 
         $box=box::where('ID',$box_id)->get();
 
+        $navcard=box::where('nav_id',1)->get();
+
+
 
         foreach($box as   $boxitem){
 
@@ -260,6 +263,7 @@ Trait  Jsonbox_id_trait
           "nav_subm":'.$nav_subm.',
           "topic":'.$topic.',
           "box":'.$box.',
+          "navcard" : '.$navcard.',
           "faqs":'. $faqs.',
           "packageDetails": '.$packageDetails.',
           "cover":'.$cover.',
