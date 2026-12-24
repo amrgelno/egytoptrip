@@ -4,7 +4,7 @@ abstract class condb {
 
   protected $localhost='db.fr-roub1.bengt.wasmernet.com:20184';
   protected $password='pw_Ul8HYxUWOjnjLw7CqrIAVnPNEtpwgmWW';
-  protected $dbuser='user_68e6d6b8';
+  protected $dbuser='user_a9afc3e8';
   protected $db2='db_a9db95dd';
 
   // Methods
