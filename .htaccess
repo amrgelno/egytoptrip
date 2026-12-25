@@ -5,7 +5,7 @@
 
     RewriteEngine On
 
-  
+    RewriteRule ^site_map.xml?$ site_map.php
     RewriteRule ^/vendor/livewire/livewire.js?$ http://localhost/DMOTOURS/vendor/livewire/livewire.js
 
     # Redirect Trailing Slashes If Not A Folder...
