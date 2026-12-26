@@ -57,6 +57,10 @@ use App\Http\Livewire\Counter;
 
 
 // vue js   &   React
+
+
+Route::permanentRedirect('/site_map.xml', '/site_map.php');
+
 Route::get('api/jsonlayoutfx', [App\Http\Controllers\jsonlayoutfx::class,'index'])->name('jsonlayoutfx');     //  Json File  for   laravelvue
 
 Route::get('/', function () {  return view('indexvue');})->name('index');
