@@ -31,7 +31,7 @@ direction: ltr!important;
 
 @media (min-width:768px)
 {
-.footer-widget{
+#footer-widget{
 
    text-align: left!important; 
 }
