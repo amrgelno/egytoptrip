@@ -31,10 +31,7 @@ direction: ltr!important;
 
 @media (min-width:768px)
 {
-#footer-widget{
 
-   text-align: left!important; 
-}
   #hero-slide .carousel-caption  {
     color:white!important;
     top: 20%!important;
@@ -46,6 +43,12 @@ direction: ltr!important;
 }
 
 @media screen and (max-width: 480px){
+
+#footer-widget{
+
+   text-align: left!important; 
+}
+    
 #hero-slide .carousel-caption {
     color:white!important;
     background: #9e9e9e2e;
