@@ -33,7 +33,7 @@ direction: ltr!important;
 {
 .footer-widget{
 
-   text-align: left; 
+   text-align: left!important; 
 }
   #hero-slide .carousel-caption  {
     color:white!important;
